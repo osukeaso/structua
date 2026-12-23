@@ -1,0 +1,97 @@
+{
+  "release": "v1.0.0",
+  "measured_utc": "2026-12-23T00:43:00Z",
+  "workbench": "https://structua.pages.dev",
+  "deployment": "https://c373945b.structua.pages.dev",
+  "official_validator": "veraPDF 1.30.4 --flavour ua1",
+  "raster": "PDFium 300 DPI",
+  "semantic_scope": "Machine, raster and text gates only. Human semantic and assistive-technology certification are not established.",
+  "checkout_status": "Product and prices configured; checkout disabled pending seller policy text and domain approval.",
+  "license_scope": "Free export up to three pages; offline signed key at four or more pages; batch processing Agency only.",
+  "cli_sha256": "3a7dfd24c42a8d97e13b237f7fac430f310915b353605c7d736298d640827aa7",
+  "wasm_sha256": "b3c101e7394ea522cee7f61da21acb22a8e89f312f1df2f01b8cd81808967bf5",
+  "app_sha256": "329ff2d37b89a67d4a49c7fa6b8ecc3834272b22065fc6a3ad7d1ce7a35dbb33",
+  "zero_shot": {
+    "documents": 30,
+    "pages": 396,
+    "official_machine_pass": 8,
+    "pixel_exact": 30,
+    "text_exact": 30,
+    "baseline_failedChecks": 81505,
+    "candidate_failedChecks": 6767,
+    "byte_identical_to_previous_candidates": 30
+  },
+  "production_browser": {
+    "free_one_page": {
+      "source_sha256": "8ab641c1b8d681aedbd121b117ac39f478f0c65cf117210f8baf14ee8fb11acf",
+      "candidate_sha256": "d85d0d7562a2f0856859273b9055adbeeed6cefd885731e2e6858ae057a2da6d",
+      "scope": "machine validation, visible raster and extracted text; no human-semantic certification",
+      "failedChecks": 0,
+      "gates": {
+        "official_machine": true,
+        "pixel_300dpi": true,
+        "exact_extracted_text": true
+      },
+      "status": "passed"
+    },
+    "licensed_nineteen_pages": {
+      "source_sha256": "e466cc94c38ba20edb570fefa9b30c1b4a8faadd3c5fb98d8f6f45183ff11327",
+      "candidate_sha256": "2a8d84870a350fd89d14b8f8af9af6e250b77d298f736c822fd7c2c233f22121",
+      "scope": "machine validation, visible raster and extracted text; no human-semantic certification",
+      "failedChecks": 0,
+      "gates": {
+        "official_machine": true,
+        "pixel_300dpi": true,
+        "exact_extracted_text": true
+      },
+      "status": "passed"
+    },
+    "network_requests_after_offline": 0,
+    "page_errors": 0
+  },
+  "samples": [
+    {
+      "source_url": "https://www.irs.gov/pub/irs-pdf/i1040sc.pdf",
+      "original": "samples/irs-schedule-c-instructions-original.pdf",
+      "reviewed": "samples/irs-schedule-c-instructions-reviewed.pdf",
+      "pages": 19,
+      "gate": {
+        "source_sha256": "e466cc94c38ba20edb570fefa9b30c1b4a8faadd3c5fb98d8f6f45183ff11327",
+        "candidate_sha256": "2a8d84870a350fd89d14b8f8af9af6e250b77d298f736c822fd7c2c233f22121",
+        "scope": "machine validation, visible raster and extracted text; no human-semantic certification",
+        "failedChecks": 0,
+        "gates": {
+          "official_machine": true,
+          "pixel_300dpi": true,
+          "exact_extracted_text": true
+        },
+        "status": "passed"
+      }
+    },
+    {
+      "source_url": "https://www.irs.gov/pub/irs-pdf/iw9.pdf",
+      "original": "samples/irs-form-w9-instructions-original.pdf",
+      "reviewed": "samples/irs-form-w9-instructions-reviewed.pdf",
+      "pages": 7,
+      "gate": {
+        "source_sha256": "ec609a8bf9fac7da593355a57e49e0aa4d569eaceca3a7a84255104d864b1c34",
+        "candidate_sha256": "9d03ab6302fc7d42b80e07e0c8198f668e2f0829633af8008612499cbe229c4e",
+        "scope": "machine validation, visible raster and extracted text; no human-semantic certification",
+        "failedChecks": 0,
+        "gates": {
+          "official_machine": true,
+          "pixel_300dpi": true,
+          "exact_extracted_text": true
+        },
+        "status": "passed"
+      }
+    }
+  ],
+  "tests": {
+    "rust_core": 332,
+    "rust_signature": 2,
+    "python": 9,
+    "cli_license_cases": 27,
+    "payment_worker": 46
+  }
+}
