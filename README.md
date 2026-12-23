@@ -28,3 +28,7 @@ Every build is tested offline against:
 
 - **Free (no signup, no watermark)**: Full local inspection, visual editing, screen-reader transcript preview on any PDF, and full PDF/UA-1 export for documents up to **3 pages**.
 - **Licensed (`$29` 14-day pass / `$15/mo` Solo / `$49/mo` Agency + CLI)**: Unlimited page counts and native `structua-cli` batch folder processing via offline Ed25519 license tokens.
+
+## Public inspection source
+
+Build instructions, supported diagnostics and local integrations: [Public inspection tools](docs/INSPECTOR.md).

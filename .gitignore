@@ -1,0 +1,10 @@
+/target/
+/packages/structua-firefox/generated/
+/packages/structua-mcp/wasm/
+/packages/structua-vscode/wasm/
+/packages/structua-firefox/wasm/
+/dist/
+*.vsix
+*.xpi
+__pycache__/
+*.pyc

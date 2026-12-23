@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>StructUA PDF Inspector</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <main>
+    <h1>StructUA PDF Inspector</h1>
+    <p>Inspect PDF page streams locally.</p>
+    <label for="file">Choose a PDF</label>
+    <input type="file" id="file" accept="application/pdf,.pdf">
+    <button type="button" id="inspect" disabled>Inspect PDF</button>
+    <p id="status" role="status" aria-live="polite">No PDF selected.</p>
+    <section id="report" hidden aria-labelledby="report-heading">
+      <h2 id="report-heading">Diagnostics</h2>
+      <dl>
+        <div><dt>Pages</dt><dd id="page-count"></dd></div>
+        <div><dt>Pages with findings</dt><dd id="findings"></dd></div>
+        <div><dt>Pages unmeasured</dt><dd id="unmeasured"></dd></div>
+      </dl>
+      <button type="button" id="download">Download JSON</button>
+      <details><summary>View full JSON</summary><pre id="json" tabindex="0"></pre></details>
+    </section>
+    <p class="scope">Independent PDF/UA machine checks and human accessibility review are still required.</p>
+  </main>
+  <script type="module" src="popup.js"></script>
+</body>
+</html>

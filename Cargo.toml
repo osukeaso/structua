@@ -1,0 +1,15 @@
+[workspace]
+members = ["crates/structua-inspector", "crates/structua-inspector-wasm"]
+resolver = "3"
+
+[workspace.package]
+version = "1.1.0"
+edition = "2024"
+license = "MIT"
+repository = "https://github.com/osukeaso/structua"
+
+[workspace.dependencies]
+lopdf = { version = "=0.48.0", default-features = false, features = ["wasm_js"] }
+flate2 = { version = "=1.1.11", default-features = false, features = ["rust_backend"] }
+serde_json = "=1.0.157"
+wasm-bindgen = "=0.2.130"

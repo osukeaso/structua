@@ -1,0 +1,19 @@
+{
+  "name": "structua-pdf-inspector",
+  "displayName": "StructUA PDF Inspector",
+  "description": "Inspect a selected local PDF and open page-stream diagnostics in a JSON editor.",
+  "version": "1.1.0",
+  "publisher": "osukeaso",
+  "license": "MIT",
+  "repository": {"type": "git", "url": "https://github.com/osukeaso/structua.git"},
+  "engines": {"vscode": "^1.85.0"},
+  "categories": ["Other"],
+  "type": "module",
+  "main": "./extension.cjs",
+  "activationEvents": ["onCommand:structua.inspectPdf"],
+  "extensionKind": ["ui"],
+  "capabilities": {"untrustedWorkspaces": {"supported": true}, "virtualWorkspaces": {"supported": false}},
+  "contributes": {
+    "commands": [{"command": "structua.inspectPdf", "title": "Inspect local PDF", "category": "StructUA"}]
+  }
+}

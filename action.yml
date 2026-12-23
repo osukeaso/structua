@@ -1,0 +1,22 @@
+name: StructUA PDF/UA-1 diagnostics
+description: Check PDF files changed in a pull request using veraPDF's machine validation profile.
+branding:
+  icon: file-text
+  color: blue
+inputs:
+  base:
+    description: Base commit or ref; fetch this history before running the action.
+    required: true
+  head:
+    description: Head commit or ref.
+    required: false
+    default: HEAD
+runs:
+  using: composite
+  steps:
+    - shell: bash
+      env:
+        STRUCTUA_BASE: ${{ inputs.base }}
+        STRUCTUA_HEAD: ${{ inputs.head }}
+        STRUCTUA_ACTION_PATH: ${{ github.action_path }}
+      run: python3 "$STRUCTUA_ACTION_PATH/scripts/validate-pr.py" --base "$STRUCTUA_BASE" --head "$STRUCTUA_HEAD"

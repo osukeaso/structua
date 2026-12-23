@@ -1,0 +1,17 @@
+{
+  "manifest_version": 3,
+  "name": "StructUA PDF Inspector",
+  "version": "1.1.0",
+  "description": "Inspect a selected local PDF and download page-stream diagnostics as JSON.",
+  "action": {"default_title": "Inspect local PDF", "default_popup": "popup.html"},
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "structua-inspector@osukeaso.github.io",
+      "strict_min_version": "128.0",
+      "data_collection_permissions": {"required": ["none"]}
+    }
+  },
+  "content_security_policy": {
+    "extension_pages": "default-src 'none'; script-src 'self' 'wasm-unsafe-eval'; worker-src 'self'; connect-src 'self'; style-src 'self'; base-uri 'none'; object-src 'none'"
+  }
+}

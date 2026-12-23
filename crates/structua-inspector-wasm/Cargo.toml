@@ -1,0 +1,15 @@
+[package]
+name = "structua-inspector-wasm"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+repository.workspace = true
+publish = false
+
+[lib]
+crate-type = ["cdylib"]
+
+[dependencies]
+structua-inspector = { path = "../structua-inspector" }
+wasm-bindgen.workspace = true
+serde_json.workspace = true
