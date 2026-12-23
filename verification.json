@@ -6,7 +6,7 @@
   "official_validator": "veraPDF 1.30.4 --flavour ua1",
   "raster": "PDFium 300 DPI",
   "semantic_scope": "Machine, raster and text gates only. Human semantic and assistive-technology certification are not established.",
-  "checkout_status": "Product and prices configured; checkout disabled pending seller policy text and domain approval.",
+  "checkout_status": "Paddle checkout domain approved; card and Base USDC purchase entry points enabled. Actual customer transactions have not been measured.",
   "license_scope": "Free export up to three pages; offline signed key at four or more pages; batch processing Agency only.",
   "cli_sha256": "3a7dfd24c42a8d97e13b237f7fac430f310915b353605c7d736298d640827aa7",
   "wasm_sha256": "b3c101e7394ea522cee7f61da21acb22a8e89f312f1df2f01b8cd81808967bf5",
@@ -93,5 +93,7 @@
     "python": 9,
     "cli_license_cases": 27,
     "payment_worker": 46
-  }
+  },
+  "checkout_deployment": "https://0997aa32.structua.pages.dev",
+  "checkout_status_measured_utc": "2026-12-23T03:30:27Z"
 }
