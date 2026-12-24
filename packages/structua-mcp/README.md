@@ -1,5 +1,7 @@
 # StructUA MCP inspector
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-osukeaso-structua-36ce4550/badge.svg)](https://www.tensorblock.co/mcp/servers/github-osukeaso-structua-36ce4550)
+
 Local read-only PDF page-stream and marked-content diagnostics. This server runs the Rust inspection subset in WebAssembly through stdio. It does not upload PDFs or perform remediation.
 
 Run the packaged server with Node.js 20 or later:
