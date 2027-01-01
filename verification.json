@@ -2,12 +2,12 @@
   "release": "v1.0.0",
   "measured_utc": "2026-12-23T00:43:00Z",
   "workbench": "https://structua.pages.dev",
-  "deployment": "https://c373945b.structua.pages.dev",
+  "deployment": "https://structua.pages.dev",
   "official_validator": "veraPDF 1.30.4 --flavour ua1",
   "raster": "PDFium 300 DPI",
   "semantic_scope": "Machine, raster and text gates only. Human semantic and assistive-technology certification are not established.",
   "checkout_status": "Paddle checkout domain approved; card and Base USDC purchase entry points enabled. Actual customer transactions have not been measured.",
-  "license_scope": "Free export up to three pages; offline signed key at four or more pages; batch processing Agency only.",
+  "license_scope": "Free full-document local inspection, irregular table and structure editing, and screen-reader transcript preview (0 PDF bytes uploaded); licensed single-PDF, Batch ZIP, and CLI export ($15/mo Solo, $29 one-time 14-Day Sprint Pass, or $49/mo Agency + CLI).",
   "cli_sha256": "3a7dfd24c42a8d97e13b237f7fac430f310915b353605c7d736298d640827aa7",
   "wasm_sha256": "b3c101e7394ea522cee7f61da21acb22a8e89f312f1df2f01b8cd81808967bf5",
   "app_sha256": "329ff2d37b89a67d4a49c7fa6b8ecc3834272b22065fc6a3ad7d1ce7a35dbb33",
@@ -94,6 +94,6 @@
     "cli_license_cases": 27,
     "payment_worker": 46
   },
-  "checkout_deployment": "https://0997aa32.structua.pages.dev",
+  "checkout_deployment": "https://structua.pages.dev/checkout",
   "checkout_status_measured_utc": "2026-12-23T03:30:27Z"
 }

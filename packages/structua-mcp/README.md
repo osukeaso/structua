@@ -1,5 +1,7 @@
 # StructUA MCP inspector
 
+> **Note (`v1.1.0` inspector limitation):** `structua-mcp 1.1.0` bundles the legacy `structua-inspector` subset, which false-flags valid `BDC` marked-content operators in pre-tagged PDFs. For accurate PDF/UA-1 (`ISO 14289-1`) diagnostics, irregular `RowSpan`/`ColSpan` table editing, and screen-reader transcript preview (`0` PDF bytes uploaded), use the live WebAssembly workbench at **<https://structua.pages.dev>** (free full-document local inspection; `$29` one-time 14-Day Sprint Pass, `$15/mo` Solo, or `$49/mo` Agency + CLI for export).
+
 Local read-only PDF page-stream and marked-content diagnostics. This server runs the Rust inspection subset in WebAssembly through stdio. It does not upload PDFs or perform remediation.
 
 Run the packaged server with Node.js 20 or later:
